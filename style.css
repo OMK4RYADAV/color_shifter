@@ -1,0 +1,30 @@
+#red {
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    background-color: red;
+}
+#yellow {
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    background-color: yellow;
+}
+
+#green {
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    background-color: greenyellow;
+}
+
+#purple {
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    background-color: indigo;
+}
+
+.canvas {
+    justify-content: center;
+}
